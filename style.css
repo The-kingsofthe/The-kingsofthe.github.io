@@ -1,0 +1,541 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ================================== */
+/* --- UNIVERSAL & HEADER STYLES --- */
+/* ================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif ;
+}
+
+body {
+    min-height: 100vh; /* <-- CHANGED from height */
+    height: auto; /* <-- ADDED to allow growing */
+    background: url(background.jpeg) no-repeat center / cover;
+    padding: 50px 5%;
+}
+
+.container { 
+    position: relative;
+    min-height: 100%; /* <-- CHANGED from height */
+    height: auto; /* <-- ADDED to allow growing */
+    background: rgba(255 ,255 ,255 , .1 );
+    border: 2px solid rgba(255 ,255 ,255 , .2 );
+    border-radius: 30px;
+    backdrop-filter: blur(30px);
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    border-bottom: 2px solid transparent ;
+    transition: .5s;
+}
+.navbar a:hover,
+.navbar a.active{
+    border-color: #fff;
+}
+
+/* ================================== */
+/* --- STYLES FOR HOME PAGE --- */
+/* ================================== */
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+    padding: 120px 5% 40px; /* <-- CHANGED: Increased top padding from 50px to 120px */
+    color: #fff;
+    box-sizing: border-box; /* <-- ADDED: Ensures padding is included in height calculation */
+}
+.home-detils h1{
+    font-size: 55px;
+    line-height: 1;
+}
+.home-detils h2{
+    font-size: 32px;
+}
+.home-detils p{
+    margin: 10px 0 20px;
+}
+.home-detils .download-social{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background: #fff;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #fff;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .5s;
+}
+.btn:hover{
+    background: transparent;
+    box-shadow: none;
+    color: #fff;
+}
+.home-detils .social-icons{
+    margin-left: 20px;
+}
+.home-detils .social-icons a{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    margin: 0 8px;
+    transition: .5s;
+}
+.home-detils .social-icons a:hover{
+    background:#fff;
+    box-shadow: 0 0 10px #fff;
+    color: #333;
+}
+.home-img .img-box{
+    position: relative;
+    width: 28vw;
+    height: 28vw;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #fff;
+    overflow: hidden;
+}
+.home-img .img-box img{
+    position: absolute;
+    top: 30px;
+    display: block;
+    width: 100%;
+    object-fit:cover ;
+}
+
+/* ================================== */
+/* --- NEW STYLES FOR ABOUT PAGE --- */
+/* ================================== */
+
+.about {
+    /* We add padding here to keep content from sticking
+      to the top/bottom and to center it.
+    */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto; /* Allow section to grow */
+    min-height: 100%; /* Try to fill the container */
+    padding: 100px 5% 40px; /* 100px padding-top to clear header */
+    color: #fff;
+    width: 100%;
+}
+
+.about h1 {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* This centers your text content nicely */
+.about-content {
+    max-width: 900px; /* Keeps text from being too wide */
+    margin: 0 auto; /* Centers the content block */
+}
+
+.about-content h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #ddd;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-content p {
+    font-size: 16px;
+    color: #ccc;
+    line-height: 1.7; /* Makes it easy to read */
+    margin-bottom: 25px;
+}
+
+/* --- Skills Section --- */
+.skills {
+    margin-top: 40px;
+}
+
+.skills h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills-category {
+    margin-bottom: 25px;
+}
+
+.skills-category h4 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap; /* Lets skills wrap to new line */
+    gap: 12px;
+}
+
+/* This is the style for the skill "bubble" */
+.skill-item {
+    background: rgba(255, 255, 255, 0.1); /* Match glass theme */
+    padding: 10px 18px;
+    border-radius: 20px; /* Rounded pill shape */
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333; /* Dark text on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* ================================== */
+/* --- NEW STYLES FOR CONTACT PAGE --- */
+/* ================================== */
+/* ================================== */
+/* --- NEW STYLES FOR CONTACT PAGE --- */
+/* ================================== */
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto; /* Allow section to grow */
+    min-height: 100%; /* Try to fill the container */
+    padding: 100px 5% 40px; /* 100px padding-top to clear header */
+    color: #fff;
+    width: 100%;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    font-size: 18px;
+    color: #ccc;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Makes cards same height */
+    gap: 30px;
+    flex-wrap: wrap; /* Allow to wrap on small screens */
+    width: 100%;
+    max-width: 800px;
+}
+
+.contact-item {
+    background: rgba(255, 255, 255, 0.1); /* Match glass theme */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    flex: 1; /* Each item takes equal space */
+    min-width: 250px; /* For responsiveness */
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.contact-item i {
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.contact-item h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-item a {
+    display: block; /* Make links stack */
+    font-size: 16px;
+    color: #ddd;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+/* ================================== */
+/* --- NEW STYLES FOR PROJECTS PAGE --- */
+/* ================================== */
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto; /* Allow section to grow */
+    min-height: 100%; /* Try to fill the container */
+    padding: 100px 5% 40px; /* 100px padding-top to clear header */
+    color: #fff;
+    width: 100%;
+}
+
+.projects h1 {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.projects-intro {
+    font-size: 18px;
+    color: #ccc;
+    line-height: 1.7;
+    max-width: 600px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* This is the grid container */
+.project-grid {
+    display: grid;
+    /* This creates 2 columns on medium screens, and 1 on small */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px; /* Keeps grid from getting too wide */
+}
+
+/* This is the card itself */
+.project-card {
+    background: rgba(255, 255, 255, 0.1); /* Match glass theme */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    overflow: hidden; /* Ensures image corners are rounded */
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px; /* Fixed height for all images */
+    object-fit: cover; /* Scales image to fit box */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.project-card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Makes card content fill the space */
+}
+
+.project-card-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.project-card-content p {
+    font-size: 15px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Pushes links to the bottom */
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* We re-use the .skill-item style from the About page! */
+.project-tech .skill-item {
+    padding: 5px 15px;
+    font-size: 13px;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+}
+
+/* We re-use the .btn style from the Home page! */
+.project-links .btn {
+    padding: 8px 20px;
+    font-size: 14px;
+    /* Add icon alignment */
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+/* ================================== */
+/* --- RESPONSIVE DESIGN (Mobile & Tablet) --- */
+/* ================================== */
+
+/* --- For Tablets and smaller (iPad, etc.) --- */
+@media (max-width: 992px) {
+    /* --- Global --- */
+    body {
+        padding: 30px 3%; /* Reduce body padding */
+    }
+    
+    /* --- Homepage --- */
+    .home {
+        flex-direction: column-reverse; /* Stack image ON TOP of text */
+        padding-top: 100px; /* Add padding for header */
+        gap: 30px; /* Reduce gap */
+    }
+    
+    .home-detils {
+        text-align: center; /* Center the text */
+    }
+    
+    .home-img .img-box {
+        width: 300px; /* Make image a fixed, smaller size */
+        height: 300px;
+    }
+    
+    /* --- About Page --- */
+    .about {
+        padding-top: 100px; /* Add padding for header */
+    }
+    .about-content {
+        flex-direction: column; /* Stack text and skills */
+        gap: 30px;
+        text-align: center;
+    }
+}
+
+
+/* --- For Phones --- */
+@media (max-width: 768px) {
+    
+    /* --- Global --- */
+    body {
+        padding: 20px; /* Even less padding */
+    }
+
+    /* --- Header --- */
+    header {
+        flex-direction: column; /* Stack logo on top of nav */
+        align-items: center;
+        gap: 10px;
+        padding: 20px 5%;
+        position: relative; /* Remove 'absolute' so it pushes content down */
+    }
+
+    .navbar a {
+        margin-left: 0; /* Remove side margin */
+        padding: 5px 10px; /* Add padding to make links easier to tap */
+    }
+    
+    /* --- Homepage --- */
+    .home {
+        padding-top: 40px; /* Reduce padding since header is not 'absolute' */
+    }
+    
+    .home-img .img-box {
+        width: 250px; /* Make image even smaller for phones */
+        height: 250px;
+    }
+
+    .home-detils h1 {
+        font-size: 40px; /* Make font smaller */
+    }
+    
+    .home-detils h2 {
+        font-size: 24px; /* Make font smaller */
+    }
+    
+    .download-social {
+        flex-direction: column; /* Stack button on top of icons */
+        gap: 20px;
+    }
+
+    .home-detils .social-icons {
+        margin-left: 0; /* Remove margin */
+    }
+    
+    /* --- About Page --- */
+    .about {
+        padding-top: 40px; /* Reduce padding */
+    }
+    
+    .about h1, .projects h1, .contact h1 {
+        font-size: 40px; /* Make all page titles smaller */
+    }
+    
+    /* --- Project Page --- */
+    .project-grid {
+        /* This line makes it 1 column on phones */
+        grid-template-columns: 1fr; 
+    }
+    
+    /* --- Contact Page --- */
+    .contact-details {
+        flex-direction: column; /* Stack contact cards */
+    }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Projects | Yasser Elnoby's Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+        <!-- This links to the SAME style.css file -->
+        <link rel = "stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="favicon.ico">
+    </head>
+    <body>
+     <!-- The container is the same, giving us the glass effect -->
+     <div class="container">
+
+        <header>
+            <a href="index.html" class="logo">Portfolio.</a> <!-- Links back to home -->
+            <nav class="navbar">
+                <a href="index.html">Home</a> <!-- Links back to home -->
+                <a href="about.html">About</a> <!-- Links to about page -->
+                
+                <!-- 'active' class is now on 'Projects' -->
+                <a href="project.html" class="active">Projects</a> 
+                
+                <a href="contact.html">Contact</a> <!-- Links to contact page -->
+            </nav>
+        </header>
+
+        <!-- This is the unique content for the Projects page -->
+        <section class="projects">
+            <h1>My Python Projects</h1>
+            <p class="projects-intro">
+                Here are a few 2D games I've built from scratch using Python. As I continue my journey into AI, this section will grow.
+            </p>
+            
+            <!-- This is the responsive grid for your project cards -->
+            <div class="project-grid">
+
+                <!-- --- PROJECT CARD 1: SNAKE GAME --- -->
+                <div class="project-card">
+                    
+                    <!-- TODO: 1. Change this src to "snake-game.jpg" after you take a screenshot -->
+                    <img src="snake-game.png" alt="Snake Game">
+                    
+                    <div class="project-card-content">
+                        <h3>Classic Snake Game</h3>
+                        <p>
+                            The timeless arcade game, Snake, built from the ground up in Python using the Turtle or Pygame library.
+                        </p>
+                        <div class="project-tech">
+                            <span class="skill-item">Python</span>
+                            <span class="skill-item">Game Logic</span>
+                        </div>
+                        <div class="project-links">
+                            
+                            <!-- TODO: 2. Change this href to your real GitHub link -->
+                            <a href="https://github.com/The-kingsofthe/snake-game" target="_blank" class="btn">
+                                <i class="ri-github-fill"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- --- PROJECT CARD 2: TURTLE RACE --- -->
+                <div class="project-card">
+                    
+                    <!-- TODO: 1. Change this src to "turtle-race.jpg" -->
+                    <img src="turtle-race.png" alt="Turtle Race Game">
+                    
+                    <div class="project-card-content">
+                        <h3>Turtle Race</h3>
+                        <p>
+                            A fun, multiplayer betting game where different colored turtles race to the finish line. Built with Python's Turtle module.
+                        </p>
+                        <div class="project-tech">
+                            <span class="skill-item">Python</span>
+                            <span class="skill-item">Turtle Module</span>
+                            <span class="skill-item">OOP</span>
+                        </div>
+                        <div class="project-links">
+                            
+                            <!-- TODO: 2. Change this href to your real GitHub link -->
+                            <a href="https://github.com/The-kingsofthe/turtle-race" target="_blank" class="btn">
+                                <i class="ri-github-fill"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- --- PROJECT CARD 3: PING PONG --- -->
+                <div class="project-card">
+                    
+                    <!-- TODO: 1. Change this src to "ping-pong.jpg" -->
+                    <img src="ping-pong.png" alt="Ping Pong Game">
+                    
+                    <div class="project-card-content">
+                        <h3>Ping Pong</h3>
+                        <p>
+                            The classic two-player Ping Pong game, complete with ball physics, paddle controls, and a scoring system.
+                        </p>
+                        <div class="project-tech">
+                            <span class="skill-item">Python</span>
+                            <span class="skill-item">Game Logic</span>
+                        </div>
+                        <div class="project-links">
+                            
+                            <!-- TODO: 2. Change this href to your real GitHub link -->
+                            <a href="https://github.com/The-kingsofthe/ping-pong" target="_blank" class="btn">
+                                <i class="ri-github-fill"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- --- PROJECT CARD 4: BRICK BREAKER --- -->
+                <div class="project-card">
+                    
+                    <!-- TODO: 1. Change this src to "brick-breaker.jpg" -->
+                    <img src="brick-breaker.png" alt="Brick Breaker Game">
+                    
+                    <div class="project-card-content">
+                        <h3>Brick Breaker Game</h3>
+                        <p>
+                            A retro-style brick-breaking game where you control a paddle to break all the bricks with a ball.
+                        </p>
+                        <div class="project-tech">
+                            <span class="skill-item">Python</span>
+                            <span class="skill-item">Collision Detection</span>
+                        </div>
+                        <div class="project-links">
+                            
+                            <!-- TODO: 2. Change this href to your real GitHub link -->
+                            <a href="https://github.com/The-kingsofthe/brick-breaker" target="_blank" class="btn">
+                                <i class="ri-github-fill"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- .project-grid -->
+        </section>
+     </div> <!-- .container -->
+      </body>
+</html>
